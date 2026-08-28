@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    padding: 0;
+   
+}
+h1{
+    color: blue;
+}
+#notes{
+    background-color: violet;
+}
+h1,h2,p{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+h1 + p{
+    color: brown;
+}
